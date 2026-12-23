@@ -1,6 +1,6 @@
 <div align="center">
 
-Madhusudan Chaudhary
+<h1> Madhusudan Chaudhary </h1>
 
 Data Analyst | US Accounting Professional | Inventory Auditor
 
@@ -28,7 +28,10 @@ I enjoy working with data, analyzing business performance, improving financial a
 
 📊 Interested in Data Analytics and Business Intelligence.
 🇺🇸 2 years of experience in US Accounting.
+
 📦 2 years of experience in Inventory Auditing.
+
 💰 Knowledge of Bookkeeping, Payroll, QuickBooks, and Xero.
+
 📈 Skilled in Advanced Excel, Power BI, and Tableau.
 🐍 Knowledge
